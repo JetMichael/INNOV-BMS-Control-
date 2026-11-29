@@ -1,0 +1,109 @@
+Privacy Policy for INNOV BMS
+
+Last Updated: November 2026
+Effective Date: November 2026
+
+1. App Information
+
+App Name: INNOV BMS
+Developer: INNOV Technologies Company Ltd
+Support Email: microidea@163.com
+
+2. Data Collection and Use
+
+INNOV BMS (hereinafter "the App") is the companion app for INNOV lithium battery packs. It connects over Bluetooth Low Energy to an INNOV battery pack through its Bluetooth bridge module, displays what the battery management system (BMS) is reporting, and allows authorised service personnel to update the firmware of the connected pack. This policy explains how we handle your information.
+
+2.1 Information We Collect
+
+The App is designed to minimize data collection. All processing happens locally on your device and on the battery pack you connect to; we operate no user accounts and no cloud servers. The App makes no network requests of any kind.
+
+Battery Data (read over Bluetooth, never uploaded to us):
+- Live telemetry reported by your BMS: pack voltage, current, state of charge, individual cell voltages, cell and pack temperatures, balancing status, cycle count
+- Protection and fault events reported by the pack (over-voltage, under-voltage, over-current, over-temperature)
+- Firmware version and device identity strings reported by the pack
+
+Bluetooth Device Information (processed locally):
+- The advertised name of nearby devices (for INNOV packs this is "INV-" followed by the module identifier) and their signal strength, used only to build the device list you choose from
+- The system-assigned identifier of the peripheral you connect to, used to keep the connection while the App is open
+
+Firmware File (only if you are an authorised service user):
+- If you choose a firmware file to update a pack, the App reads that file once and keeps a local copy inside its own sandbox, so the same file can be reused for a second pack without picking it again
+- The file name, size and the address range it covers are shown in the App
+
+Local App Data:
+- Interface language and temperature unit preferences
+- The cached firmware copy and its metadata described above
+
+Administrator Passcode:
+- The firmware update page is hidden behind a passcode. The passcode is compared locally on your device and is never transmitted anywhere. After the App is closed, the unlocked state is discarded and the passcode must be entered again.
+
+2.2 Information We Do NOT Collect
+
+- Personal accounts, usernames, or passwords for any online service (the App has no login and no server)
+- Any data uploaded to servers operated by us (the App performs no network communication)
+- Contacts, photo library, SMS, call logs, or other personal data on your device
+- Precise or coarse location data (see Section 6 regarding Android Bluetooth scanning)
+- Payment or financial information
+- Advertising identifiers, third-party analytics, or crash-reporting SDKs
+- The App contains no third-party libraries or SDKs at all
+
+3. Purpose of Data Use
+
+The information handled by the App is used solely for the following purposes:
+- Core Functionality: Connecting to your battery pack, displaying live BMS data and protection events
+- Local Records: Remembering your display preferences and the last firmware file you selected
+- Firmware Update: Reading the firmware file you pick and transferring it to the connected pack over Bluetooth, only after an administrator passcode has been entered and you have started the update yourself
+
+4. Data Storage and Protection
+
+4.1 Data Storage
+- Battery telemetry is exchanged directly between your phone and the battery pack over Bluetooth. Nothing is relayed through any server operated by us.
+- Language and unit preferences, and the cached firmware copy, are stored in the app sandbox on your device and are removed when the App is uninstalled.
+
+4.2 Data Security
+- The Bluetooth link is handled by your phone's operating system (CoreBluetooth on iOS, the Android Bluetooth stack), including the link-layer encryption those systems provide. The App does not implement or add any encryption of its own.
+- The App transmits no personal data to us. There is no account system, no telemetry, no advertising and no crash-reporting SDK.
+- The administrator passcode exists to keep the firmware update entry hidden from ordinary users. It is a local safeguard, not an authentication service, and it grants no access to any of your data.
+
+5. Data Sharing and Disclosure
+
+We commit to:
+- Not collecting or uploading your personal data in the first place
+- Not selling, trading, or transferring your data to any third parties
+- Not sharing data with advertising or analytics platforms
+- Disclosing information only when required by law
+
+6. Permission Usage Explanation
+
+Bluetooth Permission (iOS: "Bluetooth"; Android 12 and later: "Nearby devices"): Required to scan for INNOV battery packs, connect to one, and exchange battery data or firmware. The App talks only to devices you select.
+
+Location Permission (Android 11 and earlier only): Older Android versions require the location permission to be granted before an app is allowed to scan for Bluetooth devices. The App does not read, store, or transmit your location; on iOS no location permission is requested at all.
+
+Background Bluetooth (iOS "Background Modes – Uses Bluetooth LE accessories"): Used so that an in-progress firmware update is not interrupted if the screen locks or you briefly switch apps. The App does not run in the background otherwise.
+
+File Access: Used only to read the firmware file you explicitly pick in the system file picker. The App cannot browse your other files.
+
+Local Storage: Used to save your language and unit preferences, and the cached firmware copy.
+
+7. Your Rights
+
+- Right to Access: View the currently reported battery data, the selected firmware file and the app settings directly within the App.
+- Right to Deletion: You can replace or clear the cached firmware file by selecting a different file, and uninstalling the App permanently removes all local data.
+- Right to Control: Revoke the Bluetooth permission at any time in your device's system settings. Revoking it stops all communication with the battery pack.
+
+8. Children's Privacy
+
+Our App is not directed at children under the age of 13 (or the minimum age in your jurisdiction), and we do not knowingly collect personal information from children.
+
+9. Policy Updates
+
+We may update this Privacy Policy from time to time. When we do, we will update the "Last Updated" date.
+
+10. Contact Us
+
+If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
+
+Email: microidea@163.com
+Response Time: We will respond to your inquiry within 3 business days
+
+© 2026 INNOV Technologies Company Ltd All rights reserved.
